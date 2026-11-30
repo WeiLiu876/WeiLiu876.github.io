@@ -83,6 +83,9 @@ In Knowledge Based Systems 2026.
 *__Wei Liu__, Zhongyu Niu, Lang Gao, Zhiying Deng, Jun Wang, Haozhao Wang, Ruixuan Li*  
   Conference: ICML 2025.
 
+- DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs.
+*Guiyi Zeng, __Wei Liu__, Junqing Yu, Wei Yang, Zikai Song* 
+
 
 
 
