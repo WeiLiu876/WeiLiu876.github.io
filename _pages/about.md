@@ -79,8 +79,7 @@ In Knowledge Based Systems 2026.
 
 
 **Interpretability for Safety**:
-- DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs. [paper](https://openreview.net/forum?id=UvYWl9Jxej)    
-*Guiyi Zeng, __Wei Liu__, Junqing Yu, Wei Yang, Zikai Song* 
+
 
 - Adversarial Cooperative Rationalization: The Risk of Spurious Correlations in Even Clean Datasets. [paper](https://arxiv.org/abs/2505.02118) [code](https://github.com/jugechengzi/Rationalization-A2I)    
 *__Wei Liu__, Zhongyu Niu, Lang Gao, Zhiying Deng, Jun Wang, Haozhao Wang, Ruixuan Li*  
