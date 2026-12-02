@@ -95,26 +95,7 @@ In Knowledge Based Systems 2026.
 
 
 
-**Recommendation Systems**:
 
-- Confounder Balance in Next Basket Prediction.    
-  *Zhiying Deng, Jianjun Li; **Wei Liu\***; Juan Zhao*    
-  In TCYB 2026. 
-
-- Time-Interval-Aware Disentangled Expert Modeling for Next-Basket Recommendation.  
-*Zhiying Deng, Yuan Fu, Usman Farooq, Ziwei Tian, **Wei Liu\***, Jianjun Li*  
-In SIGIR 2026.
-
-- Behavior-Aware Global-Enhanced Neural Modeling for Sequential Set Recommendation.    
-*Zhiying Deng, **Wei Liu\***, Jianjun Li, Zhiqiang Guo, Qian Chen, Juan Zhao*  
-In TAI 2026.
-
-- Unbiased Interest Modeling in Sequential Basket Analysis: Addressing Repetition Bias with Multi-Factor Estimation.  
-*Zhiying Deng, Jianjun Li, **Wei Liu\***, Juan Zhao*  
-In TORS 2025. 
-
-- Multi-view Multi-aspect Neural Networks for Next-Basket Recommendation. (SIGIR 2023)  
-*Zhiying Deng, Jianjun Li, Zhiqiang Guo, __Wei Liu__, Li Zou, Guohui Li*
 
 **Causality**:
 
@@ -158,6 +139,27 @@ Conference: [ICDE 2024](https://icde2024.github.io/).
 
 - FR: Folded Rationalization with a Unified Encoder (NeurIPS 2022) [paper](https://arxiv.org/pdf/2209.08285.pdf) [code](https://github.com/jugechengzi/FR) [video](https://slideslive.com/38990450/fr-folded-rationalization-with-a-unified-encoder?ref=search-presentations-folded+rationalization)  
     *__Wei Liu__, Haozhao Wang, Jun Wang, Ruixuan Li, Chao Yue, Yuankai Zhang*
+
+**Recommendation Systems**:
+
+- Confounder Balance in Next Basket Prediction.    
+  *Zhiying Deng, Jianjun Li; **Wei Liu\***; Juan Zhao*    
+  In TCYB 2026. 
+
+- Time-Interval-Aware Disentangled Expert Modeling for Next-Basket Recommendation.  
+*Zhiying Deng, Yuan Fu, Usman Farooq, Ziwei Tian, **Wei Liu\***, Jianjun Li*  
+In SIGIR 2026.
+
+- Behavior-Aware Global-Enhanced Neural Modeling for Sequential Set Recommendation.    
+*Zhiying Deng, **Wei Liu\***, Jianjun Li, Zhiqiang Guo, Qian Chen, Juan Zhao*  
+In TAI 2026.
+
+- Unbiased Interest Modeling in Sequential Basket Analysis: Addressing Repetition Bias with Multi-Factor Estimation.  
+*Zhiying Deng, Jianjun Li, **Wei Liu\***, Juan Zhao*  
+In TORS 2025. 
+
+- Multi-view Multi-aspect Neural Networks for Next-Basket Recommendation. (SIGIR 2023)  
+*Zhiying Deng, Jianjun Li, Zhiqiang Guo, __Wei Liu__, Li Zou, Guohui Li*
 
 Service
 ====
