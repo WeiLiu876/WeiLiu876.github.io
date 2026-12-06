@@ -78,7 +78,7 @@ In ACL 2026.
 In Knowledge Based Systems 2026. 
 
 
-**Interpretability for Safety**:
+**Interpretability for Red Teaming**:
 
 
 - Adversarial Cooperative Rationalization: The Risk of Spurious Correlations in Even Clean Datasets. [paper](https://arxiv.org/abs/2505.02118) [code](https://github.com/jugechengzi/Rationalization-A2I)    
