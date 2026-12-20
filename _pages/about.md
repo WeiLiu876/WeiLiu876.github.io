@@ -78,7 +78,7 @@ In ACL 2026.
 In Knowledge Based Systems 2026. 
 
 
-**Interpretability for Red Teaming**:
+**Interpretability for Safety**:
 
 - DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs  
 *Guiyi Zeng, __Wei Liu__, Junqing Yu, Wei Yang, Zikai Song*  
